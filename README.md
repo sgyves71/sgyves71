@@ -4,5 +4,5 @@ I build test automation for web applications and asynchronous systems. My work s
 
 ## Selected projects
 
-- **[Discogs Manager](https://github.com/sgyves71/discogs-manager-info)** — A React and TypeScript catalog app with an Express API and SQLite. Playwright tests exercise the browser and API against fresh synthetic data. The [catalog integrity walkthrough](https://github.com/sgyves71/discogs-manager-info/blob/HEAD/docs/demo-three.md) shows a regression caught by an existing test and the CI evidence from before and after the fix.
+- **[Discogs Manager showcase](https://sgyves71.github.io/discogs-manager-info/)**. Watch a one-minute phone demo of a CD scan through playback. See how I use Playwright and Docker to test what happens when a local track goes missing and how the app remembers a YouTube match. [Source code](https://github.com/sgyves71/discogs-manager-info) | [Regression and CI evidence](https://github.com/sgyves71/discogs-manager-info/blob/HEAD/docs/demo-three.md)
 - **[Boss Lab](https://github.com/sgyves71/boss-lab)** — A TypeScript combat simulator with deterministic rules and replay. The [walkthrough](https://github.com/sgyves71/boss-lab/blob/HEAD/docs/demo-walkthrough.md) shows how recorded inputs make an outcome reproducible.
